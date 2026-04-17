@@ -1,0 +1,3 @@
+numpy
+matplotlib
+# tensorflow is already in the base image, but you can list it to ensure versioning
