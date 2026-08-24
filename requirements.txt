@@ -1,3 +1,9 @@
-numpy
-matplotlib
-# tensorflow is already in the base image, but you can list it to ensure versioning
+# --- Deep Learning Core Stack ---
+tensorflow==2.15.0
+keras==3.0.5
+
+# --- Scientific Computing & Data Processing ---
+numpy==1.26.4
+
+# --- Visualization & Diagnostics ---
+matplotlib==3.8.3
